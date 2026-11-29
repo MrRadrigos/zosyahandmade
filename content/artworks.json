@@ -178,7 +178,8 @@
     "priceUsd": 330,
     "status": "available",
     "photos": [
-      "uploads/nutcracker-1.jpg"
+      "uploads/nutcracker-1.jpg",
+      "uploads/nutcracker-2.jpg"
     ],
     "desc": {
       "ru": "Праздничный Щелкунчик в красно-золотом мундире на морозно-голубом фоне. Ткани с богатой фактурой и множество мелких деталей — картина, которая приносит в дом атмосферу Рождества.",
@@ -202,7 +203,8 @@
     "priceUsd": 310,
     "status": "available",
     "photos": [
-      "uploads/little-prince-1.jpg"
+      "uploads/little-prince-1.jpg",
+      "uploads/little-prince-2.jpg"
     ],
     "desc": {
       "ru": "Маленький принц, его верный Лис и волшебный лунный мир. Картина по мотивам любимой сказки — тёплая и немного мечтательная, она подойдёт и для гостиной, и для детской.",
