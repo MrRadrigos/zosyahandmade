@@ -296,7 +296,7 @@
     S.view = 'loading'; render();
     return api.load().then(function (j) {
       S.artworks = j.artworks || [];
-      S.settings = Object.assign({ usdRate: 80, telegram: '', instagram: '', pinterest: '', heroPhoto: '', aboutPhoto: '', customPhotos: [], metrikaId: '', ownerName: '', ownerEmail: '', letterPrice: null }, j.settings);
+      S.settings = Object.assign({ usdRate: 80, telegram: '', instagram: '', pinterest: '', heroPhoto: '', aboutPhoto: '', customPhotos: [], metrikaId: '', verifyYandex: '', verifyGoogle: '', verifyBing: '', ownerName: '', ownerEmail: '', letterPrice: null }, j.settings);
       while (S.settings.customPhotos.length < 5) S.settings.customPhotos.push('');
       S.baseSha = j.sha || null;
       S.pending = { uploads: new Map(), deletes: new Set() };
@@ -718,6 +718,10 @@
           field('Pinterest (ссылка на профиль)', textInput(s, 'pinterest', { type: 'url', placeholder: 'https://ru.pinterest.com/…' }))),
         section('Статистика — Яндекс Метрика', 'Номер счётчика из metrika.yandex.ru (только цифры). Пока поле пустое, статистика не собирается и баннер о cookies не показывается.',
           h('div', { class: 'row row--narrow' }, field('Номер счётчика', textInput(s, 'metrikaId', { inputmode: 'numeric', placeholder: '12345678' })))),
+        section('Поисковики — подтверждение сайта', 'Коды из Яндекс Вебмастера, Google Search Console и Bing Webmaster Tools (способ «Мета-тег»). Можно вставить весь тег <meta …> целиком — сайт сам возьмёт код.',
+          field('Яндекс Вебмастер', textInput(s, 'verifyYandex', { placeholder: 'a1b2c3d4e5f6…' })),
+          field('Google Search Console', textInput(s, 'verifyGoogle', { placeholder: 'AbCdEf…' })),
+          field('Bing Webmaster', textInput(s, 'verifyBing', { placeholder: '0123ABCD…' }))),
         section('Политика конфиденциальности', 'Кто отвечает за данные посетителей и куда писать по вопросам о них. Показывается на странице «Политика конфиденциальности».',
           h('div', { class: 'row' },
             field('Имя владельца сайта', textInput(s, 'ownerName', { placeholder: 'Татьяна …' }), 'Если пусто — «Татьяна, автор ZosyaHandmadePictures».'),
