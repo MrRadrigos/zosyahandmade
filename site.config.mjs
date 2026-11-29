@@ -15,3 +15,7 @@ export const CATS = ['all', 'animals', 'portraits', 'landscapes', 'interior', 'k
 // Цвета заглушек для работ без фото и для примеров «На заказ».
 export const TONES = ['#B9C4C6', '#D4B79A', '#AEB6C8', '#A9BDB4', '#DCCB96', '#E1C7C2', '#C9B9A6', '#B8BFC9', '#B4C2B2', '#D2C6B0'];
 export const CUSTOM_TONES = ['#C9B9A6', '#B8BFC9', '#B4C2B2', '#D2C6B0', '#E0CCC4'];
+
+// Ключ IndexNow (не секрет — лежит на сайте файлом /<ключ>.txt): им подписываются уведомления
+// для Bing, Яндекса и др. об изменённых страницах. Менять не нужно.
+export const INDEXNOW_KEY = 'a8b8a4790d3b8f5d4de96907e496b258';
