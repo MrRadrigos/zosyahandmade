@@ -266,6 +266,85 @@
     "tone": "#E1C7C2"
   },
   {
+    "slug": "name-set-miya",
+    "title": {
+      "ru": "Именной набор «МИЯ»",
+      "en": "Name Set “MIYA”"
+    },
+    "cats": [
+      "names",
+      "kids"
+    ],
+    "w": null,
+    "h": null,
+    "framed": true,
+    "price": 7500,
+    "priceUsd": null,
+    "status": "available",
+    "photos": [
+      "uploads/name-set-miya-1.jpg",
+      "uploads/name-set-miya-2.jpg",
+      "uploads/name-set-miya-3.jpg"
+    ],
+    "desc": {
+      "ru": "Именной набор для детской, вдохновлённый гжельской росписью: синие узоры на белом, малиновые буквы, розовая рамка в горошек. Три девочки в шляпках, у каждой свой характер. Каждая буква 22 × 22 см. Сделан на заказ — такой же можно заказать с вашим именем.",
+      "en": "A name set for a child’s room inspired by Gzhel painting: blue patterns on white, raspberry letters and a pink polka-dot frame. Three girls in hats, each with her own character. Each letter is 22 × 22 cm. Made to order — you can order one with your own name."
+    },
+    "tone": "#D2C6B0"
+  },
+  {
+    "slug": "name-set-eva",
+    "title": {
+      "ru": "Именной набор «ЕВА»",
+      "en": "Name Set “EVA”"
+    },
+    "cats": [
+      "names",
+      "kids"
+    ],
+    "w": null,
+    "h": null,
+    "framed": true,
+    "price": 7500,
+    "priceUsd": null,
+    "status": "available",
+    "photos": [
+      "uploads/name-set-eva-1.jpg",
+      "uploads/name-set-eva-2.jpg"
+    ],
+    "desc": {
+      "ru": "Три буквы с девочками в розовых оттенках — от нежно-пудрового до малинового. Рамка в горошек, фон с мелким сердечным узором. Сделан на заказ — такой же можно заказать с вашим именем.",
+      "en": "Three letters with girls in shades of pink, from soft powder to raspberry. A polka-dot frame and a background with tiny hearts. Made to order — you can order one with your own name."
+    },
+    "tone": "#B9C4C6"
+  },
+  {
+    "slug": "name-set-mira",
+    "title": {
+      "ru": "Именной набор «МИРА»",
+      "en": "Name Set “MIRA”"
+    },
+    "cats": [
+      "names",
+      "kids"
+    ],
+    "w": null,
+    "h": null,
+    "framed": true,
+    "price": 10000,
+    "priceUsd": null,
+    "status": "available",
+    "photos": [
+      "uploads/name-set-mira-1.jpg",
+      "uploads/name-set-mira-2.jpg"
+    ],
+    "desc": {
+      "ru": "Четыре буквы с девочками в зелёно-жёлтых платьицах, по мотивам палитры ириса: золотистая рама, фиолетовые буквы. Можно повесить в ряд или «лесенкой». Сделан на заказ — такой же можно заказать с вашим именем.",
+      "en": "Four letters with girls in green and yellow dresses, inspired by the colours of an iris: gold frames and violet letters. Hang them in a row or as a staircase. Made to order — you can order one with your own name."
+    },
+    "tone": "#D4B79A"
+  },
+  {
     "slug": "white-tiger",
     "title": {
       "ru": "Белый тигр",
@@ -486,85 +565,6 @@
       "en": "The classic tumbling blocks pattern — a 3D illusion made from dozens of fabric scraps: florals, polka dots, stripes and solids. One of my first pieces, over ten years old and still in excellent condition."
     },
     "tone": "#B8BFC9"
-  },
-  {
-    "slug": "name-set-miya",
-    "title": {
-      "ru": "Именной набор «МИЯ»",
-      "en": "Name Set “MIYA”"
-    },
-    "cats": [
-      "names",
-      "kids"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "private",
-    "photos": [
-      "uploads/name-set-miya-1.jpg",
-      "uploads/name-set-miya-2.jpg",
-      "uploads/name-set-miya-3.jpg"
-    ],
-    "desc": {
-      "ru": "Именной набор для детской, вдохновлённый гжельской росписью: синие узоры на белом, малиновые буквы, розовая рамка в горошек. Три девочки в шляпках, у каждой свой характер. Каждая буква 22 × 22 см. Сделан на заказ — такой же можно заказать с вашим именем.",
-      "en": "A name set for a child’s room inspired by Gzhel painting: blue patterns on white, raspberry letters and a pink polka-dot frame. Three girls in hats, each with her own character. Each letter is 22 × 22 cm. Made to order — you can order one with your own name."
-    },
-    "tone": "#D2C6B0"
-  },
-  {
-    "slug": "name-set-eva",
-    "title": {
-      "ru": "Именной набор «ЕВА»",
-      "en": "Name Set “EVA”"
-    },
-    "cats": [
-      "names",
-      "kids"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "private",
-    "photos": [
-      "uploads/name-set-eva-1.jpg",
-      "uploads/name-set-eva-2.jpg"
-    ],
-    "desc": {
-      "ru": "Три буквы с девочками в розовых оттенках — от нежно-пудрового до малинового. Рамка в горошек, фон с мелким сердечным узором. Сделан на заказ — такой же можно заказать с вашим именем.",
-      "en": "Three letters with girls in shades of pink, from soft powder to raspberry. A polka-dot frame and a background with tiny hearts. Made to order — you can order one with your own name."
-    },
-    "tone": "#B9C4C6"
-  },
-  {
-    "slug": "name-set-mira",
-    "title": {
-      "ru": "Именной набор «МИРА»",
-      "en": "Name Set “MIRA”"
-    },
-    "cats": [
-      "names",
-      "kids"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "private",
-    "photos": [
-      "uploads/name-set-mira-1.jpg",
-      "uploads/name-set-mira-2.jpg"
-    ],
-    "desc": {
-      "ru": "Четыре буквы с девочками в зелёно-жёлтых платьицах, по мотивам палитры ириса: золотистая рама, фиолетовые буквы. Можно повесить в ряд или «лесенкой». Сделан на заказ — такой же можно заказать с вашим именем.",
-      "en": "Four letters with girls in green and yellow dresses, inspired by the colours of an iris: gold frames and violet letters. Hang them in a row or as a staircase. Made to order — you can order one with your own name."
-    },
-    "tone": "#D4B79A"
   },
   {
     "slug": "zebra",
