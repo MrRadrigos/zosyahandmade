@@ -10,11 +10,11 @@
       "masterpieces",
       "interior"
     ],
-    "w": null,
-    "h": null,
+    "w": 47,
+    "h": 34,
     "framed": true,
-    "price": null,
-    "priceUsd": null,
+    "price": 28000,
+    "priceUsd": 310,
     "status": "available",
     "photos": [
       "uploads/girl-with-a-pearl-earring-1.jpg",
@@ -39,11 +39,11 @@
       "portraits",
       "interior"
     ],
-    "w": 30,
-    "h": 42,
+    "w": 45,
+    "h": 33,
     "framed": true,
-    "price": null,
-    "priceUsd": null,
+    "price": 30000,
+    "priceUsd": 330,
     "status": "available",
     "photos": [
       "uploads/girl-in-a-poppy-field-1.jpg",
@@ -67,11 +67,11 @@
       "landscapes",
       "interior"
     ],
-    "w": 50,
-    "h": 40,
+    "w": 45.5,
+    "h": 31,
     "framed": true,
-    "price": null,
-    "priceUsd": null,
+    "price": 32000,
+    "priceUsd": 355,
     "status": "available",
     "photos": [
       "uploads/starry-night-1.jpg",
@@ -93,11 +93,11 @@
     "cats": [
       "animals"
     ],
-    "w": 40,
-    "h": 50,
+    "w": 45.5,
+    "h": 32,
     "framed": true,
-    "price": null,
-    "priceUsd": null,
+    "price": 27000,
+    "priceUsd": 300,
     "status": "available",
     "photos": [
       "uploads/cat-in-red-glasses-1.jpg"
@@ -107,6 +107,108 @@
       "en": "Meet Baba Murra — a cat with red glasses, a colourful scarf and plenty of personality. Different colours, patterns and textures come together piece by piece; there will never be another Baba Murra exactly like her."
     },
     "tone": "#A9BDB4"
+  },
+  {
+    "slug": "madonna-and-child",
+    "title": {
+      "ru": "Богородица с младенцем",
+      "en": "Madonna and Child"
+    },
+    "cats": [
+      "portraits",
+      "interior",
+      "kids"
+    ],
+    "w": null,
+    "h": null,
+    "framed": true,
+    "price": 30000,
+    "priceUsd": 330,
+    "status": "available",
+    "photos": [
+      "uploads/madonna-and-child-1.jpg",
+      "uploads/madonna-and-child-2.jpg",
+      "uploads/madonna-and-child-3.jpg"
+    ],
+    "desc": {
+      "ru": "Образ Богородицы с младенцем в витражном стиле: синий и золото, лучистый фон, серебристая рама с растительным орнаментом. Каждый лучик фона — отдельный кусочек хлопковой ткани.",
+      "en": "Madonna and Child in a stained-glass style: blue and gold, a radiant background and a silver frame with a floral pattern. Each ray of the background is a separate piece of cotton fabric."
+    },
+    "tone": "#A9BDB4"
+  },
+  {
+    "slug": "dama-madama",
+    "title": {
+      "ru": "Дама Мадама",
+      "en": "Dama Madama"
+    },
+    "cats": [
+      "animals",
+      "portraits"
+    ],
+    "w": 40.5,
+    "h": 29,
+    "framed": true,
+    "price": 28000,
+    "priceUsd": 310,
+    "status": "available",
+    "photos": [
+      "uploads/dama-madama-1.jpg"
+    ],
+    "desc": {
+      "ru": "Кошка со своим стилем и характером: мягкий тюрбан, элегантный халат и выразительные голубые глаза. Каждая деталь собрана вручную из тканей разных фактур и оттенков — смешная и очень обаятельная картина для любителей кошек.",
+      "en": "A cat with her own style and personality: a soft turban, an elegant robe and expressive blue eyes. Every detail is handcrafted from fabrics of different textures and shades — a playful, charming piece for cat lovers and anyone who enjoys unusual home decor."
+    },
+    "tone": "#E1C7C2"
+  },
+  {
+    "slug": "nutcracker",
+    "title": {
+      "ru": "Щелкунчик",
+      "en": "The Nutcracker"
+    },
+    "cats": [
+      "kids",
+      "interior"
+    ],
+    "w": 46,
+    "h": 32,
+    "framed": true,
+    "price": 30000,
+    "priceUsd": 330,
+    "status": "available",
+    "photos": [
+      "uploads/nutcracker-1.jpg"
+    ],
+    "desc": {
+      "ru": "Праздничный Щелкунчик в красно-золотом мундире на морозно-голубом фоне. Ткани с богатой фактурой и множество мелких деталей — картина, которая приносит в дом атмосферу Рождества.",
+      "en": "A festive Nutcracker in a red and gold uniform against a frosty blue background. Rich textures and intricate details make this one-of-a-kind textile artwork a warm touch of Christmas magic for your home."
+    },
+    "tone": "#C9B9A6"
+  },
+  {
+    "slug": "little-prince",
+    "title": {
+      "ru": "Маленький принц",
+      "en": "The Little Prince"
+    },
+    "cats": [
+      "kids"
+    ],
+    "w": 43,
+    "h": 30,
+    "framed": true,
+    "price": 28000,
+    "priceUsd": 310,
+    "status": "available",
+    "photos": [
+      "uploads/little-prince-1.jpg"
+    ],
+    "desc": {
+      "ru": "Маленький принц, его верный Лис и волшебный лунный мир. Картина по мотивам любимой сказки — тёплая и немного мечтательная, она подойдёт и для гостиной, и для детской.",
+      "en": "The Little Prince, his faithful fox and a magical moonlit world. Inspired by the timeless story, this piece brings a touch of warmth, wonder and imagination to a living room or a child’s room."
+    },
+    "tone": "#B8BFC9"
   },
   {
     "slug": "stained-glass-cat",
@@ -132,258 +234,6 @@
     "desc": {
       "ru": "Кот с золотым нимбом в витражном стиле: голубой, шалфейный и золото. Становится центральным акцентом в гостиной или прихожей и хорошо сочетается с деревом, льном и плетением.",
       "en": "A cat with a golden halo in a stained-glass style: blue, sage and gold. A striking centrepiece for a living room or hallway that pairs well with wood, linen and wicker."
-    },
-    "tone": "#DCCB96"
-  },
-  {
-    "slug": "lioness-and-two-cubs",
-    "title": {
-      "ru": "Львица с львятами",
-      "en": "Lioness and Two Cubs"
-    },
-    "cats": [
-      "animals"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/lioness-and-two-cubs-1.jpg"
-    ],
-    "desc": {
-      "ru": "Нежный портрет львицы с двумя львятами — о тепле, защите и тихой связи матери и детей. Охра, золото, коричневый и глубокий зелёный. Работа 2026 года.",
-      "en": "A tender portrait of a lioness with her two cubs, exploring warmth, protection and the quiet bond between mother and young. Ochre, golden, brown and deep green fabrics. Created in 2026."
-    },
-    "tone": "#E1C7C2"
-  },
-  {
-    "slug": "tenderness",
-    "title": {
-      "ru": "Нежность",
-      "en": "Tenderness"
-    },
-    "cats": [
-      "animals",
-      "interior"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/tenderness-1.jpg",
-      "uploads/tenderness-2.jpg"
-    ],
-    "desc": {
-      "ru": "Момент нежности между двумя львами: даже дикие, сильные звери способны на трогательную близость. Тёплая охристая гамма, голубое небо, рама с растительным орнаментом.",
-      "en": "A moment of tenderness between two lions — even strong wild animals share quiet affection. A warm ochre palette, blue sky and a frame with a floral pattern."
-    },
-    "tone": "#C9B9A6"
-  },
-  {
-    "slug": "beagle-portrait",
-    "title": {
-      "ru": "Портрет бигля",
-      "en": "Beagle Portrait"
-    },
-    "cats": [
-      "animals",
-      "kids"
-    ],
-    "w": 21,
-    "h": 30,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/beagle-portrait-1.jpg"
-    ],
-    "desc": {
-      "ru": "Бигль, который будто вот-вот сорвётся с места: поднятый хвост, настороженные уши, взгляд, полный энергии. Формат А4.",
-      "en": "A beagle that looks ready to dash off: tail up, ears alert, full of energy. A4 format."
-    },
-    "tone": "#B8BFC9"
-  },
-  {
-    "slug": "horse-portrait",
-    "title": {
-      "ru": "Портрет лошади",
-      "en": "Horse Portrait"
-    },
-    "cats": [
-      "animals"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/horse-portrait-1.jpg"
-    ],
-    "desc": {
-      "ru": "Одна из самых ранних работ. Грива собрана из десятков отдельных прядей ткани в коричневых и золотых оттенках, глубокая синяя рама перекликается с холодным зимним небом.",
-      "en": "One of my earliest pieces. The mane is built from dozens of individual fabric strands in shades of brown and gold; the deep blue frame echoes the cool winter sky."
-    },
-    "tone": "#B4C2B2"
-  },
-  {
-    "slug": "sphynx-cat-portrait",
-    "title": {
-      "ru": "Портрет кота сфинкса",
-      "en": "Sphynx Cat Portrait"
-    },
-    "cats": [
-      "animals"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/sphynx-cat-portrait-1.jpg"
-    ],
-    "desc": {
-      "ru": "Серо-бежевые переходы ткани передают характерную морщинистую кожу сфинкса, голубые глаза добавляют выразительности. Портрет обрамляет разноцветная арка — синий, зелёный, золотистый.",
-      "en": "Grey and beige fabric gradients capture the sphynx’s distinctive wrinkled skin, and blue eyes add expression. A multicoloured arch of blue, green and gold frames the portrait."
-    },
-    "tone": "#D2C6B0"
-  },
-  {
-    "slug": "grey-cat",
-    "title": {
-      "ru": "Серый кот",
-      "en": "Grey Cat"
-    },
-    "cats": [
-      "animals"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/grey-cat-1.jpg",
-      "uploads/grey-cat-2.jpg"
-    ],
-    "desc": {
-      "ru": "Кот из фактурных тканей в оттенках серого, белого и бежевого, с яркими янтарными глазами. Многослойная мозаика из небольших кусочков ткани.",
-      "en": "A cat made of textured fabrics in grey, white and beige, with bright amber eyes — a layered mosaic of small fabric pieces."
-    },
-    "tone": "#B9C4C6"
-  },
-  {
-    "slug": "tabby-cat",
-    "title": {
-      "ru": "Полосатый кот",
-      "en": "Tabby Cat"
-    },
-    "cats": [
-      "animals",
-      "kids"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/tabby-cat-1.jpg"
-    ],
-    "desc": {
-      "ru": "Тёплый и уютный кот, собранный из множества кусочков ткани: фактура, узоры и оттенки становятся частью образа. Для уютного интерьера, детской или в подарок любителю кошек.",
-      "en": "A warm, cosy cat assembled from many pieces of fabric, where texture, pattern and colour become part of the image. For a cosy home, a child’s room or a cat lover."
-    },
-    "tone": "#D4B79A"
-  },
-  {
-    "slug": "deer-in-the-winter-forest",
-    "title": {
-      "ru": "Олень в зимнем лесу",
-      "en": "Deer in the Winter Forest"
-    },
-    "cats": [
-      "animals",
-      "landscapes",
-      "kids"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/deer-in-the-winter-forest-1.jpg"
-    ],
-    "desc": {
-      "ru": "Тихий зимний момент: олень в заснеженном лесу, собранный из узорчатых тканей. Слой за слоем разные фактуры складываются в тёплый, сказочный зимний пейзаж.",
-      "en": "A quiet winter moment: a gentle deer in a snowy forest, made from patterned fabrics. Layer by layer, textures and colours come together into a warm, whimsical winter scene."
-    },
-    "tone": "#AEB6C8"
-  },
-  {
-    "slug": "madonna-and-child",
-    "title": {
-      "ru": "Богородица с младенцем",
-      "en": "Madonna and Child"
-    },
-    "cats": [
-      "portraits",
-      "interior",
-      "kids"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/madonna-and-child-1.jpg",
-      "uploads/madonna-and-child-2.jpg",
-      "uploads/madonna-and-child-3.jpg"
-    ],
-    "desc": {
-      "ru": "Образ Богородицы с младенцем в витражном стиле: синий и золото, лучистый фон, серебристая рама с растительным орнаментом. Каждый лучик фона — отдельный кусочек хлопковой ткани.",
-      "en": "Madonna and Child in a stained-glass style: blue and gold, a radiant background and a silver frame with a floral pattern. Each ray of the background is a separate piece of cotton fabric."
-    },
-    "tone": "#A9BDB4"
-  },
-  {
-    "slug": "girl-in-a-hat",
-    "title": {
-      "ru": "Девушка в шляпе",
-      "en": "Girl in a Hat"
-    },
-    "cats": [
-      "portraits",
-      "landscapes"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/girl-in-a-hat-1.jpg"
-    ],
-    "desc": {
-      "ru": "Вечер у моря: солнце опускается за горизонт, девушка в большой шляпе смотрит вдаль. Каждый фрагмент ткани работает как мазок кисти — создаёт свет, движение и настроение.",
-      "en": "An evening by the sea: the sun sets and a girl in a wide hat gazes into the distance. Each fabric piece works like a brushstroke, creating light, movement and mood."
     },
     "tone": "#DCCB96"
   },
@@ -414,6 +264,179 @@
     "tone": "#E1C7C2"
   },
   {
+    "slug": "white-tiger",
+    "title": {
+      "ru": "Белый тигр",
+      "en": "White Tiger"
+    },
+    "cats": [
+      "animals"
+    ],
+    "w": null,
+    "h": null,
+    "framed": true,
+    "price": null,
+    "priceUsd": null,
+    "status": "available",
+    "photos": [
+      "uploads/white-tiger-1.jpg"
+    ],
+    "desc": {
+      "ru": "Белый тигр с ясными голубыми глазами среди зелёной листвы. Полосы, шерсть и листья собраны из тканей разных фактур — работа выглядит объёмной и живой.",
+      "en": "A striking white tiger with clear blue eyes among green leaves. The stripes, fur and foliage are built from fabrics of different textures, giving the piece depth and life."
+    },
+    "tone": "#B9C4C6"
+  },
+  {
+    "slug": "christmas-bell",
+    "title": {
+      "ru": "Рождественский колокольчик",
+      "en": "A Little Christmas Magic"
+    },
+    "cats": [
+      "interior"
+    ],
+    "w": null,
+    "h": null,
+    "framed": false,
+    "price": null,
+    "priceUsd": null,
+    "status": "available",
+    "photos": [
+      "uploads/christmas-bell-1.jpg"
+    ],
+    "desc": {
+      "ru": "Золотой колокольчик, красный бант и зимняя зелень на праздничной ткани со снежинками. Небольшая рождественская картина, которая добавит дому уюта и праздничного настроения.",
+      "en": "A golden bell, a red bow and winter greenery on festive snowflake fabric. A charming piece of seasonal wall decor that brings handmade Christmas magic into your home."
+    },
+    "tone": "#D4B79A"
+  },
+  {
+    "slug": "tenderness",
+    "title": {
+      "ru": "Нежность",
+      "en": "Tenderness"
+    },
+    "cats": [
+      "animals",
+      "interior"
+    ],
+    "w": null,
+    "h": null,
+    "framed": true,
+    "price": null,
+    "priceUsd": null,
+    "status": "reorder",
+    "photos": [
+      "uploads/tenderness-1.jpg",
+      "uploads/tenderness-2.jpg"
+    ],
+    "desc": {
+      "ru": "Момент нежности между двумя львами: даже дикие, сильные звери способны на трогательную близость. Тёплая охристая гамма, голубое небо, рама с растительным орнаментом.",
+      "en": "A moment of tenderness between two lions — even strong wild animals share quiet affection. A warm ochre palette, blue sky and a frame with a floral pattern."
+    },
+    "tone": "#C9B9A6"
+  },
+  {
+    "slug": "beagle-portrait",
+    "title": {
+      "ru": "Портрет бигля",
+      "en": "Beagle Portrait"
+    },
+    "cats": [
+      "animals",
+      "kids"
+    ],
+    "w": 21,
+    "h": 30,
+    "framed": true,
+    "price": null,
+    "priceUsd": null,
+    "status": "reorder",
+    "photos": [
+      "uploads/beagle-portrait-1.jpg"
+    ],
+    "desc": {
+      "ru": "Бигль, который будто вот-вот сорвётся с места: поднятый хвост, настороженные уши, взгляд, полный энергии. Формат А4.",
+      "en": "A beagle that looks ready to dash off: tail up, ears alert, full of energy. A4 format."
+    },
+    "tone": "#B8BFC9"
+  },
+  {
+    "slug": "tabby-cat",
+    "title": {
+      "ru": "Полосатый кот",
+      "en": "Tabby Cat"
+    },
+    "cats": [
+      "animals",
+      "kids"
+    ],
+    "w": null,
+    "h": null,
+    "framed": true,
+    "price": null,
+    "priceUsd": null,
+    "status": "reorder",
+    "photos": [
+      "uploads/tabby-cat-1.jpg"
+    ],
+    "desc": {
+      "ru": "Тёплый и уютный кот, собранный из множества кусочков ткани: фактура, узоры и оттенки становятся частью образа. Для уютного интерьера, детской или в подарок любителю кошек.",
+      "en": "A warm, cosy cat assembled from many pieces of fabric, where texture, pattern and colour become part of the image. For a cosy home, a child’s room or a cat lover."
+    },
+    "tone": "#D4B79A"
+  },
+  {
+    "slug": "girl-in-a-hat",
+    "title": {
+      "ru": "Девушка в шляпе",
+      "en": "Girl in a Hat"
+    },
+    "cats": [
+      "portraits",
+      "landscapes"
+    ],
+    "w": null,
+    "h": null,
+    "framed": true,
+    "price": null,
+    "priceUsd": null,
+    "status": "reorder",
+    "photos": [
+      "uploads/girl-in-a-hat-1.jpg"
+    ],
+    "desc": {
+      "ru": "Вечер у моря: солнце опускается за горизонт, девушка в большой шляпе смотрит вдаль. Каждый фрагмент ткани работает как мазок кисти — создаёт свет, движение и настроение.",
+      "en": "An evening by the sea: the sun sets and a girl in a wide hat gazes into the distance. Each fabric piece works like a brushstroke, creating light, movement and mood."
+    },
+    "tone": "#DCCB96"
+  },
+  {
+    "slug": "lady-in-a-pink-hat",
+    "title": {
+      "ru": "Дама в розовой шляпе",
+      "en": "Lady in a Pink Hat"
+    },
+    "cats": [
+      "portraits"
+    ],
+    "w": null,
+    "h": null,
+    "framed": true,
+    "price": null,
+    "priceUsd": null,
+    "status": "reorder",
+    "photos": [
+      "uploads/lady-in-a-pink-hat-1.jpg"
+    ],
+    "desc": {
+      "ru": "Ранняя работа 2018 года: смелые цвета, выразительные формы, богатые узоры и фактуры — время поиска собственного языка в ткани.",
+      "en": "An early piece from 2018: bold colours, expressive shapes, rich patterns and textures — from the time I was searching for my own visual language in fabric."
+    },
+    "tone": "#B4C2B2"
+  },
+  {
     "slug": "union-jack",
     "title": {
       "ru": "Флаг Великобритании",
@@ -427,7 +450,7 @@
     "framed": true,
     "price": null,
     "priceUsd": null,
-    "status": "available",
+    "status": "private",
     "photos": [
       "uploads/union-jack-1.jpg"
     ],
@@ -451,7 +474,7 @@
     "framed": true,
     "price": null,
     "priceUsd": null,
-    "status": "available",
+    "status": "private",
     "photos": [
       "uploads/tumbling-blocks-1.jpg",
       "uploads/tumbling-blocks-2.jpg"
@@ -461,30 +484,6 @@
       "en": "The classic tumbling blocks pattern — a 3D illusion made from dozens of fabric scraps: florals, polka dots, stripes and solids. One of my first pieces, over ten years old and still in excellent condition."
     },
     "tone": "#B8BFC9"
-  },
-  {
-    "slug": "lady-in-a-pink-hat",
-    "title": {
-      "ru": "Дама в розовой шляпе",
-      "en": "Lady in a Pink Hat"
-    },
-    "cats": [
-      "portraits"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "available",
-    "photos": [
-      "uploads/lady-in-a-pink-hat-1.jpg"
-    ],
-    "desc": {
-      "ru": "Ранняя работа 2018 года: смелые цвета, выразительные формы, богатые узоры и фактуры — время поиска собственного языка в ткани.",
-      "en": "An early piece from 2018: bold colours, expressive shapes, rich patterns and textures — from the time I was searching for my own visual language in fabric."
-    },
-    "tone": "#B4C2B2"
   },
   {
     "slug": "name-set-miya",
@@ -564,31 +563,6 @@
       "en": "Four letters with girls in green and yellow dresses, inspired by the colours of an iris: gold frames and violet letters. Hang them in a row or as a staircase. Made to order — you can order one with your own name."
     },
     "tone": "#D4B79A"
-  },
-  {
-    "slug": "girl-in-the-wind",
-    "title": {
-      "ru": "Девушка на ветру",
-      "en": "Girl in the Wind"
-    },
-    "cats": [
-      "portraits",
-      "landscapes"
-    ],
-    "w": null,
-    "h": null,
-    "framed": true,
-    "price": null,
-    "priceUsd": null,
-    "status": "private",
-    "photos": [
-      "uploads/girl-in-the-wind-1.jpg"
-    ],
-    "desc": {
-      "ru": "Синее развевающееся платье, горы, море и декоративная рама с мозаичными медальонами. Работа 2016 года, сделана в подарок.",
-      "en": "A flowing blue dress, mountains, the sea and a decorative frame with mosaic medallions. Made in 2016 as a gift."
-    },
-    "tone": "#AEB6C8"
   },
   {
     "slug": "zebra",

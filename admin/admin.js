@@ -405,9 +405,9 @@
     return h('span', { class: 'mini', style: '--tone:' + (tone || '#D9D2C4') }, photo ? h('img', { src: photoUrl(photo), alt: '', loading: 'lazy' }) : null);
   }
 
-  // Статусы работы: «Не продаётся» — из личной коллекции или подарок, на сайте как проданная
-  var STATUS_LABEL = { available: 'В наличии', sold: 'Продано', 'private': 'Не продаётся' };
-  var NEXT_STATUS = { available: 'sold', sold: 'private', 'private': 'available' };
+  // Статусы работы: «Нет в наличии» — можно заказать повтор; «Не продаётся» — пример работы, без цены и заказа
+  var STATUS_LABEL = { available: 'В наличии', reorder: 'Нет в наличии', sold: 'Продано', 'private': 'Не продаётся' };
+  var NEXT_STATUS = { available: 'reorder', reorder: 'sold', sold: 'private', 'private': 'available' };
 
   function listView() {
     var rows = S.artworks.map(function (a, i) {
@@ -586,7 +586,7 @@
       }), h('span', {}, c.label));
     }));
 
-    var status = h('div', { class: 'seg', role: 'radiogroup' }, [['available', 'В наличии'], ['sold', 'Продано'], ['private', 'Не продаётся']].map(function (s) {
+    var status = h('div', { class: 'seg', role: 'radiogroup' }, [['available', 'В наличии'], ['reorder', 'Нет в наличии'], ['sold', 'Продано'], ['private', 'Не продаётся']].map(function (s) {
       return h('label', {}, h('input', { type: 'radio', name: 'status', value: s[0], checked: a.status === s[0], onchange: function () { a.status = s[0]; } }), h('span', {}, s[1]));
     }));
 
@@ -610,7 +610,7 @@
             field('Цена, $ (для английской версии)', usdInput)),
           usdHint,
           h('label', { class: 'check' }, h('input', { type: 'checkbox', checked: !!a.framed, onchange: function (e) { a.framed = e.target.checked; } }), 'В раме')),
-        section('Статус', 'Проданная или непродающаяся работа остаётся на сайте приглушённой, вместо «Купить» — «Заказать похожую».', h('div', {}, status)),
+        section('Статус', '«Нет в наличии» — вместо «Купить» кнопка «Заказать повтор». «Продано» — «Заказать похожую». «Не продаётся» — работа-пример: без цены и без кнопок заказа.', h('div', {}, status)),
         section('Темы', 'По ним работает фильтр в каталоге. Можно выбрать несколько.', cats),
         section('Описание', 'Пара предложений о работе: ткани, цвета, настроение. Показывается в блоке «О работе».',
           h('div', { class: 'row' },

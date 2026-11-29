@@ -109,7 +109,7 @@ textarea.input { min-height: 120px; resize: vertical; line-height: 1.55; }
 .check { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; font-size: 15px; min-height: 46px; }
 .check input { width: 20px; height: 20px; accent-color: var(--accent); }
 
-.seg { display: inline-flex; border: 1px solid var(--line-2); }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line-2); }
 .seg label { cursor: pointer; }
 .seg input { position: absolute; opacity: 0; pointer-events: none; }
 .seg span { display: block; padding: 11px 18px; font-size: 14px; font-weight: 600; color: var(--muted); }
