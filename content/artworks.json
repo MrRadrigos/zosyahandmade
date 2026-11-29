@@ -213,18 +213,18 @@
   {
     "slug": "stained-glass-cat",
     "title": {
-      "ru": "Витражный кот",
-      "en": "Stained-Glass Cat"
+      "ru": "Лунный кот",
+      "en": "Moon Cat"
     },
     "cats": [
       "animals",
       "interior"
     ],
-    "w": null,
-    "h": null,
+    "w": 47,
+    "h": 33,
     "framed": true,
-    "price": null,
-    "priceUsd": null,
+    "price": 27000,
+    "priceUsd": 300,
     "status": "available",
     "photos": [
       "uploads/stained-glass-cat-1.jpg",
@@ -250,8 +250,8 @@
     "w": null,
     "h": null,
     "framed": true,
-    "price": null,
-    "priceUsd": null,
+    "price": 6500,
+    "priceUsd": 75,
     "status": "available",
     "photos": [
       "uploads/cowboy-on-the-fence-1.jpg",

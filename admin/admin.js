@@ -296,7 +296,7 @@
     S.view = 'loading'; render();
     return api.load().then(function (j) {
       S.artworks = j.artworks || [];
-      S.settings = Object.assign({ usdRate: 80, telegram: '', instagram: '', pinterest: '', heroPhoto: '', aboutPhoto: '', customPhotos: [], metrikaId: '', ownerName: '', ownerEmail: '' }, j.settings);
+      S.settings = Object.assign({ usdRate: 80, telegram: '', instagram: '', pinterest: '', heroPhoto: '', aboutPhoto: '', customPhotos: [], metrikaId: '', ownerName: '', ownerEmail: '', letterPrice: null }, j.settings);
       while (S.settings.customPhotos.length < 5) S.settings.customPhotos.push('');
       S.baseSha = j.sha || null;
       S.pending = { uploads: new Map(), deletes: new Set() };
@@ -708,6 +708,9 @@
         section('Цены в долларах', 'В английской версии цены показываются в долларах. Если у работы не указана своя цена в $, она считается по этому курсу и округляется до $5–10.',
           h('div', { class: 'row row--narrow' },
             field('Курс', h('div', { class: 'affix' }, h('span', {}, '1 $ ='), numInput(s, 'usdRate', { step: '0.5' }), h('span', {}, '₽'))))),
+        section('Именной декор', 'Цена одной буквы показывается в блоке «На заказ». Пусто — строка не показывается.',
+          h('div', { class: 'row row--narrow' },
+            field('Цена за букву', h('div', { class: 'affix' }, numInput(s, 'letterPrice', { step: '100', placeholder: '2500' }), h('span', {}, '₽'))))),
         section('Контакты', 'Куда ведут кнопки «Купить», «Обсудить заказ» и ссылки в подвале.',
           h('div', { class: 'row' },
             field('Telegram', handleIn('telegram')),
