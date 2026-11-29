@@ -1,7 +1,7 @@
 // Все тексты сайта на двух языках.
 export const T = {
   ru: {
-    nav: ['Главная', 'Готовые работы', 'На заказ', 'Обо мне', 'Доставка и контакты'],
+    nav: ['Главная', 'Готовые работы', 'На заказ', 'Обо мне', 'Вопросы', 'Доставка и контакты'],
     menu: 'Меню',
     cats: { all: 'Все', animals: 'Животные', portraits: 'Портреты', landscapes: 'Пейзажи', interior: 'Интерьерные', kids: 'Детское', names: 'Именные работы и буквы', masterpieces: 'Репродукции известных шедевров' },
     metaDesc: 'Текстильные картины ручной работы в технике кинусайга: картины из ткани по мотивам Ван Гога, Вермеера, сказок, портреты животных и именной декор для детской. Каждая работа — единственная, можно заказать похожую.',
@@ -24,8 +24,52 @@ export const T = {
     artTitleTail: 'текстильная картина ручной работы',
     customLetters: 'Именной декор для детской: каждая буква 20 × 20 см — {price} за одну букву.',
     aboutTitle: 'Обо мне',
-    aboutText: 'Меня зовут Татьяна, я художник и автор текстильных картин. Мой творческий путь в технике кинусайга начался в 2018 году. С тех пор моя техника и стиль постепенно менялись. Сегодня я работаю с крупными фрагментами ткани, выразительными формами и тщательно подобранными цветовыми сочетаниями. Для меня ткань — это не просто материал. Это способ создавать картины через цвет, фактуру и форму. Каждая работа создаётся вручную и существует в единственном экземпляре.',
+    aboutText: 'Меня зовут Татьяна, я художник и автор текстильных картин. Мой творческий путь в технике кинусайга начался в 2014 году. С тех пор моя техника и стиль постепенно менялись. Сегодня я работаю с крупными фрагментами ткани, выразительными формами и тщательно подобранными цветовыми сочетаниями. Для меня ткань — это не просто материал. Это способ создавать картины через цвет, фактуру и форму. Каждая работа создаётся вручную и существует в единственном экземпляре.',
     signature: 'Татьяна',
+    // Вопросы и ответы на главной. Блок ответа: строка — абзац, { steps: [[заголовок, абзац, …], …] } — этапы, { list: [...] } — список.
+    // {years} — сколько лет с 2014 года (считается при сборке)
+    faqTitle: 'Кинусайга: искусство создавать картины из ткани',
+    faq: [
+      { q: 'Что такое кинусайга?', a: [
+        'Кинусайга — традиционная японская техника создания картин из кусочков ткани.',
+        'Изначально японские мастера использовали для этого старые, изношенные кимоно, давая дорогим тканям вторую жизнь. Из фрагментов шёлка создавались изображения, которые закреплялись в специально подготовленных углублениях на деревянной основе из мягких пород дерева.',
+        'Современная кинусайга несколько отличается от первоначальной техники. Сегодня в работе преимущественно используются хлопковые ткани, а также сатин, бархат и другие материалы. Основой для картин служит пенопласт, в котором делают прорези для закрепления ткани.',
+        'По сути, кинусайга — это искусство создания текстильных картин из доступных материалов, где каждый фрагмент ткани становится частью единой композиции.'
+      ] },
+      { q: 'Как создаётся картина?', a: [
+        'Создание каждой работы — последовательный процесс, который обычно включает от 4 до 6 основных этапов.',
+        { steps: [
+          ['Выбор эскиза', 'Всё начинается с идеи и выбора изображения, которое станет основой будущей картины. На этом этапе определяется композиция, прорабатываются основные элементы и детали.'],
+          ['Подбор цветовой палитры', 'Для каждой работы формируется собственная палитра тканей. Важно не просто подобрать подходящие цвета, но и учесть фактуру, плотность и особенности каждого материала.'],
+          ['Подбор тканей', 'Я использую ткани из собственной коллекции либо специально подбираю материалы в магазинах под конкретную работу. Выбор зависит от эскиза, цветового решения и того результата, который хочется получить в итоге.'],
+          ['Изготовление картины', 'Самый творческий и трудоёмкий этап. Каждый фрагмент ткани подбирается, вырезается и аккуратно закрепляется в основе. Постепенно отдельные элементы складываются в цельную картину.'],
+          ['Оформление в раму', 'Для каждой работы индивидуально подбирается оформление. Рамы тоже изготавливаются с использованием ткани, чтобы гармонично дополнить изображение.'],
+          ['Подготовка к продаже', 'Завершающий этап — фотосъёмка готовой работы и подготовка к продаже. Каждая картина отправляется покупателю в индивидуальной коробке с красивой упаковкой.']
+        ] }
+      ] },
+      { q: 'Сколько времени занимает изготовление одной картины?', a: [
+        'Я занимаюсь кинусайгой уже {years} лет, поэтому на одну работу в среднем уходит от одного до трёх рабочих дней.',
+        'Срок зависит от сложности эскиза, количества элементов, композиции и наличия подходящих тканей. В это время входит полный цикл: от подготовки материалов до оформления готовой картины в раму.'
+      ] },
+      { q: 'Какие размеры картин бывают?', a: [
+        'Чаще всего мои работы бывают таких размеров:',
+        { list: ['небольшие — примерно 25 × 25 см;', 'средние — примерно 30 × 40 см;', 'крупные — примерно 45 × 32 см.'] },
+        'Каждая работа индивидуальна: размер зависит от композиции и выбранного изображения. Точный размер указан на странице каждой картины.'
+      ] },
+      { q: 'Можно ли заказать картину по индивидуальному эскизу?', a: [
+        'Да, конечно! Пришлите изображение или референс, который вам нравится, — мы обсудим, можно ли воплотить его в технике кинусайга.',
+        'Если изображение подходит, мы согласуем композицию, цветовую палитру, материалы и другие детали будущей работы.',
+        'Важно: не каждое изображение можно полностью адаптировать под кинусайгу. Это зависит от особенностей эскиза и его детализации.'
+      ] },
+      { q: 'Можно ли сделать портрет питомца по фотографии?', a: [
+        'Кинусайга не предполагает точного копирования фотографий, как, например, живописный портрет. Это самостоятельное декоративное искусство, основанное на работе с формами, цветами и фактурами ткани, и не все детали фотографии можно передать текстилем.',
+        'Поэтому я не делаю точные портретные копии питомцев по фотографиям. Но мы можем обсудить стилизованную композицию, если исходное изображение подходит для этой техники.'
+      ] },
+      { q: 'Есть ли международная доставка?', a: [
+        'Да! Я отправляю работы не только по России, но и в другие страны.',
+        'Международная доставка обсуждается индивидуально. Она оплачивается отдельно, стоимость зависит от страны, размеров посылки и способа отправки. Сроки и удобный способ доставки согласовываем заранее.'
+      ] }
+    ],
     shipTitle: 'Доставка',
     shipText: 'Я отправляю готовые работы по России и принимаю заказы на международную доставку. Стоимость доставки не входит в стоимость картины и рассчитывается отдельно в зависимости от страны назначения, размера и способа отправки. Перед покупкой я сообщу стоимость и варианты доставки.',
     contactTitle: 'Контакты',
@@ -82,7 +126,7 @@ export const T = {
     ]
   },
   en: {
-    nav: ['Home', 'Available Art', 'Custom Art', 'About', 'Delivery & Contact'],
+    nav: ['Home', 'Available Art', 'Custom Art', 'About', 'FAQ', 'Delivery & Contact'],
     menu: 'Menu',
     cats: { all: 'All', animals: 'Animals', portraits: 'Portraits', landscapes: 'Landscapes', interior: 'Interior', kids: 'Kids', names: 'Names & Letters', masterpieces: 'Famous Masterpieces' },
     metaDesc: 'Original handmade textile wall art in the Japanese kinusaiga technique: fabric pictures after Van Gogh and Vermeer, fairy-tale scenes and animal portraits. Every piece is one of a kind — commissions welcome, worldwide shipping on request.',
@@ -105,8 +149,50 @@ export const T = {
     artTitleTail: 'Original Handmade Textile Art',
     customLetters: 'Name decor for a child’s room: each letter is 20 × 20 cm — {price} per letter.',
     aboutTitle: 'About the Artist',
-    aboutText: 'My name is Tanya, and I am the artist behind ZosyaHandmadePictures. My journey into textile art began in 2018, when I discovered the Kinusaiga technique and started exploring fabric as an artistic medium. Over the years, my technique and visual style have evolved. Today I work with larger fabric shapes, expressive forms and carefully selected colour palettes. For me, fabric is more than a material — it is a way to create art through colour, texture and form. Each artwork is handmade and one of a kind.',
+    aboutText: 'My name is Tanya, and I am the artist behind ZosyaHandmadePictures. My journey into textile art began in 2014, when I discovered the Kinusaiga technique and started exploring fabric as an artistic medium. Over the years, my technique and visual style have evolved. Today I work with larger fabric shapes, expressive forms and carefully selected colour palettes. For me, fabric is more than a material — it is a way to create art through colour, texture and form. Each artwork is handmade and one of a kind.',
     signature: 'Tanya',
+    faqTitle: 'Kinusaiga: the art of painting with fabric',
+    faq: [
+      { q: 'What is kinusaiga?', a: [
+        'Kinusaiga is a traditional Japanese technique of creating pictures from pieces of fabric.',
+        'Japanese artisans originally used old, worn-out kimonos, giving precious fabrics a second life. Pieces of silk were tucked into grooves carved into a soft wooden board to form an image.',
+        'Modern kinusaiga differs a little from the original technique. Today it mostly uses cotton, as well as satin, velvet and other fabrics, and the base is a foam board with cuts that hold the fabric in place.',
+        'In essence, kinusaiga is the art of creating textile pictures where every piece of fabric becomes part of a single composition.'
+      ] },
+      { q: 'How is an artwork made?', a: [
+        'Each piece goes through a step-by-step process, usually four to six main stages.',
+        { steps: [
+          ['Choosing the design', 'It all starts with an idea and the image that will become the basis of the artwork. At this stage I plan the composition and work out the main elements and details.'],
+          ['Building the colour palette', 'Every artwork gets its own palette of fabrics. It’s not only about the right colours — texture, weight and the character of each fabric matter too.'],
+          ['Selecting fabrics', 'I use fabrics from my own collection or source them specially for a particular piece, depending on the design, the colour scheme and the result I want to achieve.'],
+          ['Making the picture', 'The most creative and labour-intensive stage. Each piece of fabric is chosen, cut and carefully tucked into the base, until the separate elements come together into one picture.'],
+          ['Framing', 'The frame is chosen individually for every artwork and is also finished with fabric, so that it complements the image.'],
+          ['Preparing for sale', 'Finally, the finished artwork is photographed and prepared for sale. Every picture is shipped in its own box, beautifully packed.']
+        ] }
+      ] },
+      { q: 'How long does it take to make one artwork?', a: [
+        'I have been working in kinusaiga for {years} years, so one piece usually takes one to three working days.',
+        'The time depends on the complexity of the design, the number of elements, the composition and the availability of the right fabrics. It covers the full cycle — from preparing materials to framing the finished picture.'
+      ] },
+      { q: 'What sizes are available?', a: [
+        'My artworks most often come in these sizes:',
+        { list: ['small — about 25 × 25 cm (10 × 10 in);', 'medium — about 30 × 40 cm (12 × 16 in);', 'large — about 45 × 32 cm (18 × 13 in).'] },
+        'Every piece is individual, and the size depends on the composition and the chosen image. The exact size is listed on each artwork’s page.'
+      ] },
+      { q: 'Can I commission an artwork from my own design?', a: [
+        'Yes, of course! Send me an image or reference you like, and we’ll discuss whether it can be translated into kinusaiga.',
+        'If the image works for the technique, we’ll agree on the composition, colour palette, fabrics and other details of the future artwork.',
+        'Please note that not every image can be fully adapted to kinusaiga — it depends on the design and its level of detail.'
+      ] },
+      { q: 'Can you make a pet portrait from a photo?', a: [
+        'Kinusaiga is not about copying a photograph precisely, the way a painted portrait would. It is a decorative art built on shapes, colours and fabric textures, and not every detail of a photo can be rendered in textile.',
+        'That’s why I don’t make exact pet portraits from photos. But we can discuss a stylised composition if the original image suits the technique.'
+      ] },
+      { q: 'Do you ship internationally?', a: [
+        'Yes! I ship my artworks within Russia and to other countries.',
+        'International shipping is arranged individually and paid separately; the cost depends on the destination, the parcel size and the shipping method. We agree on the timing and the most convenient delivery option in advance.'
+      ] }
+    ],
     shipTitle: 'Shipping',
     shipText: 'I offer shipping within Russia and international shipping. Shipping is not included in the artwork price and is calculated separately depending on the destination, size and shipping method. Please contact me before purchase to receive shipping options and a shipping quote.',
     contactTitle: 'Contact',

@@ -68,6 +68,12 @@ section[id], div[id] { scroll-margin-top: var(--header-h); }
 .logo { font-family: var(--serif); font-size: 22px; font-weight: 600; letter-spacing: 0.01em; color: var(--ink); white-space: nowrap; }
 .logo:hover { color: var(--ink); text-decoration: none; }
 .header__right { display: flex; align-items: center; gap: 28px; }
+/* Узкие телефоны (iPhone SE/mini, 375 px): логотип чуть меньше и отступы плотнее, чтобы шапка не вылезала за край */
+@media (max-width: 400px) {
+  .header__bar { gap: 12px; }
+  .logo { font-size: 20px; }
+  .header__right { gap: 10px; }
+}
 .nav { display: none; gap: 26px; }
 .nav a { padding: 4px 0; font-size: 14px; font-weight: 500; color: var(--ink); white-space: nowrap; }
 .nav a:hover { color: var(--accent); text-decoration: none; }
@@ -98,6 +104,11 @@ section[id], div[id] { scroll-margin-top: var(--header-h); }
 .hero__img.ph--has-img::before { display: none; }
 .hero__img.ph--has-img > img { position: static; width: auto; height: auto; max-height: min(72vh, 760px); object-fit: contain; mix-blend-mode: multiply; }
 /* Компьютер: текст слева, картина справа — на первом экране видно и работу, и заголовок с кнопкой */
+/* Меню во всю ширину — только когда помещаются все 6 пунктов (иначе бургер) */
+@media (min-width: 1040px) {
+  .nav { display: flex; }
+  .burger, .mnav { display: none !important; }
+}
 @media (min-width: 960px) {
   .hero--photo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: clamp(32px, 4vw, 72px); padding: clamp(32px, 6vh, 72px) 20px clamp(48px, 8vh, 88px); }
   .hero--photo .hero__text { order: -1; padding: 0; }
@@ -157,6 +168,26 @@ section[id], div[id] { scroll-margin-top: var(--header-h); }
 .about__text { display: grid; gap: 20px; max-width: 560px; }
 .about__text .body-text { font-size: 17px; line-height: 1.7; text-wrap: pretty; }
 .signature { font-family: var(--serif); font-style: italic; font-size: 22px; color: var(--ink); }
+
+/* Вопросы и ответы */
+.faq { background: var(--bg-alt); }
+.faq__inner { padding: 72px 20px 80px; display: grid; gap: 36px; max-width: 880px; }
+.faq__list { border-top: 1px solid var(--line); }
+.faq__item { border-bottom: 1px solid var(--line); }
+.faq__item summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; cursor: pointer; list-style: none; }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary h3 { font-family: var(--serif); font-size: clamp(22px, 2.6vw, 27px); font-weight: 500; line-height: 1.2; color: var(--ink); }
+.faq__item summary::after { content: ''; flex: none; width: 14px; height: 14px; background: linear-gradient(var(--ink), var(--ink)) center / 14px 1.5px no-repeat, linear-gradient(var(--ink), var(--ink)) center / 1.5px 14px no-repeat; transition: transform .3s ease; }
+.faq__item[open] summary::after { transform: rotate(45deg); }
+.faq__item summary:hover h3 { color: var(--accent); }
+.faq__item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.faq__a { display: grid; gap: 14px; padding: 0 0 28px; max-width: 720px; color: var(--ink-3); font-size: 16px; line-height: 1.7; text-wrap: pretty; }
+.faq__a ul { display: grid; gap: 4px; padding-left: 20px; }
+.faq__steps { display: grid; gap: 16px; padding: 0; list-style: none; counter-reset: step; }
+.faq__steps li { counter-increment: step; display: grid; gap: 4px; padding-left: 40px; position: relative; }
+.faq__steps li::before { content: counter(step); position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 600; color: var(--accent); background: var(--bg); }
+.faq__steps h4 { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.6; color: var(--ink); }
+.faq__item summary h3 { margin: 0; }
 
 /* Доставка и контакты */
 .delivery { border-top: 1px solid var(--line); }
@@ -297,8 +328,6 @@ body.has-sticky .consent { bottom: calc(84px + env(safe-area-inset-bottom)); }
 }
 @media (min-width: 960px) {
   .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .nav { display: flex; }
-  .burger, .mnav { display: none !important; }
   .two-cols, .delivery__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .art__grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
   .art__info { position: sticky; top: 88px; }
